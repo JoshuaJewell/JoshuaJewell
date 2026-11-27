@@ -57,7 +57,7 @@
     <strong><a href="https://github.com/JoshuaJewell/agentic">agentic</a></strong> — Experimental collection of Python & Julia agent scripts that interface with LM Studio’s REST API (WIP — use at your own risk). Developed further by <a href="https://github.com/Hyperpolymath/thejeffparadox">Hyperpolymath's TJP repository</a>.
   </li>
   <li>
-    <strong><a href="https://github.com/JoshuaJewell/Step-Free">Step‑Free</a></strong> — Training code, preprocessing and evaluation for AI image‑detection project using contrastive/self‑supervised learning (CSSL) that targets artefacts introduced by variational autoencoders (VAE's) used in AI image generation. Developed further by <a href="https://github.com/Hyperpolymath/zerostep">Hyperpolymath's ZeroStep repository</a>.
+    <strong><a href="https://github.com/JoshuaJewell/Step-Free">Step‑Free</a></strong> — Training code, preprocessing and evaluation for AI image‑detection project using contrastive/self‑supervised learning (CSSL) that targets artefacts introduced by variational autoencoders (VAEs) used in AI image generation. Developed further by <a href="https://github.com/Hyperpolymath/zerostep">Hyperpolymath's ZeroStep repository</a>.
   </li>
   <li>
     <strong><a href="https://github.com/JoshuaJewell/Noahs-APT">Noahs‑APT</a></strong> — Intended to be apt with concurrent fetching of packages for increased speed. (deprecated)
@@ -70,13 +70,13 @@
     <strong><a href="https://github.com/Metadatastician/IDApTIK">ID:ApTIK</a></strong> — Multiplayer stealth puzzle‑platformer game in Rust. Active development branch of ApTIK.
   </li>
   <li>
-    <strong><a href="https://github.com/JoshuaJewell/heartbeat">heartbeat</a></strong> — Don't ask, it doesn't work <i>and</i> somehow a major contributer to making my GitHub such a mess. 
+    <strong><a href="https://github.com/JoshuaJewell/heartbeat">heartbeat</a></strong> — Don't ask, it doesn't work <i>and</i> somehow a major contributor to making my GitHub such a mess. 
   </li>
   <li>
-    <strong><a href="https://github.com/JoshuaJewell/newpipedb-visualisation">newpipedb‑visualisation</a></strong> — Julia scripts intended visualise NewPipe/Tubular playlist databases for personal analysis.
+    <strong><a href="https://github.com/JoshuaJewell/newpipedb-visualisation">newpipedb‑visualisation</a></strong> — Julia scripts intended to visualise NewPipe/Tubular playlist databases for personal analysis.
   </li>
   <li>
-    <strong><a href="https://github.com/JoshuaJewell/Tubular-for-vis">Tubular‑for‑vis</a></strong> — Fork of Tubular intended provide new playlist visualisation features.
+    <strong><a href="https://github.com/JoshuaJewell/Tubular-for-vis">Tubular‑for‑vis</a></strong> — Fork of Tubular intended to provide new playlist visualisation features.
   </li>
   <li>
     <strong><a href="https://github.com/JoshuaJewell/Polity">Polity</a></strong> — Recursive unit simulation strategy computer game about politics and demographics.
